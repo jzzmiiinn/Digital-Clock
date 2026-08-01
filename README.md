@@ -61,9 +61,9 @@ No installation or additional dependencies are required.
 
 ## 📸 Preview
 
-![Project Screenshot](images/screenshot.png)
+![Project Screenshot]
 
-> Replace the image path with your own project screenshot.
+<img width="959" height="470" alt="image" src="https://github.com/user-attachments/assets/f8d68c19-066b-468d-90eb-820c0b735b33" />
 
 ## 🌱 Future Improvements
 
